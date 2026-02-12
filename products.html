@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Resin Art Company</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f8f8;
+    }
+    nav {
+      background-color: #333;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    header {
+      background-color: #000000cc;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .product {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    .product img,
+    .product-slideshow {
+      width: 100%;
+      height: 200px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    .product-slideshow {
+      position: relative;
+      overflow: hidden;
+    }
+    .product-slideshow img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+    .product-slideshow img.active {
+      opacity: 1;
+      z-index: 1;
+    }
+    .product h3 {
+      margin: 15px 0 10px;
+    }
+    .product p {
+      color: #555;
+    }
+    .price {
+      font-weight: bold;
+      color: #ff4081;
+      margin-top: 10px;
+    }
+    .buy-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #25D366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .buy-btn:hover {
+      background-color: #128C7E;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="learn.html">Learn Academy</a>
+  </nav>
+
+  <header>Our Resin Products</header>
+
+  <div class="product-grid">
+    <div class="product">
+      <div class="product-slideshow">
+        <img class="active" src="https://i.ibb.co/Q7qXSBWm/IMG-7241.jpg" alt="Resin Tray">
+        <img src="https://i.ibb.co/7d3xGVrX/IMG-7196.jpg" alt="Resin Tray 2">
+        <img src="https://i.ibb.co/fd2bYR7j/IMG-7204.jpg" alt="Resin Tray 3">
+      </div>
+      <h3>Resin Tray</h3>
+      <p>Handmade decorative resin tray.</p>
+      <div class="price">₹499</div>
+      <a class="buy-btn" href="https://wa.me/919602850402?text=I'm%20interested%20in%20the%20Resin%20Tray">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <div class="product-slideshow">
+        <img class="active" src="https://i.ibb.co/yFzZ0t2V/IMG-7240.jpg" alt="Coaster Set">
+      </div>
+      <h3>Coaster Set</h3>
+      <p>Beautiful set of 4 resin coasters.</p>
+      <div class="price">₹699</div>
+      <a class="buy-btn" href="https://wa.me/919602850402?text=I'm%20interested%20in%20the%20Coaster%20Set">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <div class="product-slideshow">
+        <img class="active" src="https://i.ibb.co/dsncVLbG/IMG-7239.jpg" alt="Wall Clock">
+      </div>
+      <h3>Wall Clock</h3>
+      <p>Elegant resin wall clock for home decor.</p>
+      <div class="price">₹999</div>
+      <a class="buy-btn" href="https://wa.me/919602850402?text=I'm%20interested%20in%20the%20Wall%20Clock">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <div class="product-slideshow">
+        <img class="active" src="https://i.ibb.co/bM9RzDrf/IMG-7238.jpg" alt="Keychain Pack">
+      </div>
+      <h3>Keychain Pack</h3>
+      <p>Colorful personalized resin keychains.</p>
+      <div class="price">₹299</div>
+      <a class="buy-btn" href="https://wa.me/919602850402?text=I'm%20interested%20in%20the%20Keychain%20Pack">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <div class="product-slideshow">
+        <img class="active" src="https://i.ibb.co/gZX9M4nN/IMG-7237.jpg" alt="Alphabet Set">
+      </div>
+      <h3>Alphabet Set</h3>
+      <p>Creative resin alphabet molds for decor.</p>
+      <div class="price">₹599</div>
+      <a class="buy-btn" href="https://wa.me/919602850402?text=I'm%20interested%20in%20the%20Alphabet%20Set">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <div class="product-slideshow">
+        <img class="active" src="https://i.ibb.co/ZpmVHtPx/IMG-7235.jpg" alt="Keychain Pack">
+      </div>
+      <h3>Keychain Pack</h3>
+      <p>Colorful personalized resin keychains.</p>
+      <div class="price">₹299</div>
+      <a class="buy-btn" href="https://wa.me/919602850402?text=I'm%20interested%20in%20the%20Keychain%20Pack">Buy Now</a>
+    </div>
+  </div>
+
+  <script>
+    const slideshows = document.querySelectorAll('.product-slideshow');
+    slideshows.forEach(slideshow => {
+      const images = slideshow.querySelectorAll('img');
+      let index = 0;
+      if (images.length > 1) {
+        setInterval(() => {
+          images[index].classList.remove('active');
+          index = (index + 1) % images.length;
+          images[index].classList.add('active');
+        }, 2000);
+      }
+    });
+  </script>
+
+</body>
+</html>

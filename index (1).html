@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resin Art Company</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-papHKVg2HFljXYTGBKZ0fKPyJ3u5bGczGEGIRv0ZrI1b3dHc6r1vR2CjREhlXH9ppnV8lQl6eM7eov2CjLb5YQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: Futura, sans-serif;
+    }
+
+    header {
+      background-color: #000000cc;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+
+    nav {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 10px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+      background-size: cover;
+      background-position: center;
+      transition: background-image 1s ease-in-out;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background-color: #ff4081;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .products-section {
+      padding: 40px 20px;
+      background-color: #f8f8f8;
+      text-align: center;
+    }
+
+    .products-section h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .product {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      text-align: left;
+    }
+
+    .product img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      margin: 15px 0 10px;
+    }
+
+    .product p {
+      color: #555;
+    }
+
+    .product .price {
+      font-weight: bold;
+      margin-top: 10px;
+      color: #ff4081;
+    }
+
+    .product a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .testimonials {
+      padding: 40px 20px;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .testimonials h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .testimonial {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .testimonial img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .testimonial h4 {
+      margin: 10px 0 5px;
+    }
+
+    .stars {
+      color: #ffc107;
+    }
+
+    footer {
+      background-color: #222;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .social-icons {
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      margin: 0 10px;
+      color: white;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <img src="https://i.ibb.co/gMpyLP8B/IMG-7261-removebg-preview.png" alt="Logo" style="height:160px; vertical-align: middle; margin-right: 15px;">
+  Resin Art Company
+</header>
+
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="academy.html">Learn Academy</a>
+  </nav>
+
+  <div class="hero" id="hero">
+    <h1>Explore the World of Resin</h1>
+    <a class="btn" href="shop.html">Shop Now</a>
+  </div>
+
+  <section class="products-section">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <a class="product" href="product1.html">
+        <img src="
+https://i.ibb.co/KzfmwSsG/IMG-7218.jpg" alt="Resin Tray">
+
+        <h3>Resin Tray</h3>
+        <p>Handmade decorative resin tray.</p>
+        <div class="price">₹499</div>
+      </a>
+      <a class="product" href="product2.html">
+        <img src="https://i.ibb.co/mCSm5JcG/IMG-7253.jpg" alt="Table top">
+        <h3>Table top</h3>
+        <p>Beautiful set of 4 resin table top.</p>
+        <div class="price">₹699</div>
+      </a>
+      <a class="product" href="product3.html">
+        <img src="https://i.ibb.co/zh7nDcYq/IMG-7203.jpg" alt="Wall Clock">
+        <h3>Wall Clock</h3>
+        <p>Elegant resin wall clock for home decor.</p>
+        <div class="price">₹999</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <img src="https://i.ibb.co/FRDHsfG/IMG-7259.jpg" alt="Customer 1">
+        <h4>Pramod soni</h4>
+        <div class="stars">★★★★★</div>
+        <p>The resin tray I received is absolutely stunning! Excellent quality and fast delivery.</p>
+      </div>
+      <div class="testimonial">
+        <img src="https://i.ibb.co/FRDHsfG/IMG-7259.jpg" alt="Customer 2">
+        <h4>Amit kumawat</h4>
+        <div class="stars">★★★★☆</div>
+        <p>Beautiful craftsmanship. The coasters are perfect for my coffee table. Will order more!</p>
+      </div>
+      <div class="testimonial">
+        <img src="https://i.ibb.co/3YLwVnVs/IMG-7260.jpg" alt="Customer 3">
+        <h4>Manoj sharma</h4>
+        <div class="stars">★★★★★</div>
+        <p>Very elegant wall clock, matched my living room decor beautifully. Highly recommended!</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Contact us at: resinartcompany@example.com | Phone: +91-9602850402</p>
+    <div class="social-icons">
+      <a href="https://instagram.com/resinartcompany" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://youtube.com/@resinartcompany" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://facebook.com/resinartcompany" target="_blank"><i class="fab fa-facebook"></i></a>
+    </div>
+    <p>&copy; 2025 Resin Art Company. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const hero = document.getElementById('hero');
+    const images = [
+      'https://i.ibb.co/Ndswp6T4/pexels-thirdman-7256779.jpg',
+      'https://i.ibb.co/7d3xGVrX/IMG-7196.jpg',
+      'https://i.ibb.co/fd2bYR7j/IMG-7204.jpg'
+    ];
+    let current = 0;
+
+    function changeBackground() {
+      hero.style.backgroundImage = `url('${images[current]}')`;
+      current = (current + 1) % images.length;
+    }
+
+    changeBackground();
+    setInterval(changeBackground, 4000);
+  </script>
+</body>
+</html>
